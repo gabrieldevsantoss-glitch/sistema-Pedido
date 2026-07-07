@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="compras.css">
+</head>
+
+<body>
+<form action="">
+    <h1>COMPRAS</h1>
+<div id="divTabela">
+    <h1>Lista de Produtos</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>descrição</th>
+                <th>valor</th>
+            </tr>
+        </thead> 
+
+        <tbody id="corpoTabela"></tbody>
+
+
+    </table>
+</div>
+    <h1>Escolha de Produtos</h1>
+    <span>Produtos</span> <select name="SelectProdutos" id="SelectProdutos"  value = "" ></select> <br>
+
+    <label for="Quantidade"> Quantidade <input type="number" id="InputQuantidade" min="0"> </label> <br>
+    
+    <button id="BotAddCarrinho" type="button"> Adicionar Produto </button>
+
+    <h1>Carrinho de Compras</h1>
+    <span>total</span> <p id="Total"></p>
+    <button type="submit"> Finalizar compra </button>
+</form>
+<script src="compras.js" type="module"></script>
+</body>
+
+</html>

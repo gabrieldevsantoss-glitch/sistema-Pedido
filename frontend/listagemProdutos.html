@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Listagem de Produtos</title>
+
+    <!--
+        Aqui poderia ser ligado um arquivo CSS para estilizar a tabela.
+        Como está comentado, a página funciona sem ele.
+    -->
+    <!-- <link rel="stylesheet" href="listagemProdutos.css"> -->
+</head>
+
+<body>
+    <!-- Título principal da página -->
+    <h1>Listagem de Produtos</h1>
+
+    <!--
+        Tabela onde os produtos serão exibidos.
+        O JavaScript irá preencher dinamicamente o conteúdo do tbody.
+    -->
+    <table id="tbProdutos">
+        <thead>
+            <tr>
+                <th>Descrição</th>
+                <th>Valor</th>
+                <th>Alterar</th>
+                <th>Remover</th>
+            </tr>
+        </thead>
+
+        <!--
+            O corpo da tabela começa vazio.
+            As linhas serão criadas pelo JavaScript.
+        -->
+        <tbody></tbody>
+    </table>
+
+    <!--
+        Script responsável por buscar os produtos na API simulada
+        e montar as linhas da tabela.
+    -->
+    <script type="module" src="/frontend/listagemProdutos.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remover Produto</title>
+
+    <!--
+        Importa um arquivo CSS para estilizar a página.
+    -->
+    <link rel="stylesheet" href="cadProduto.css">
+</head>
+
+<body>
+    <!-- Título principal da tela. -->
+    <h1>Remover Produto</h1>
+
+    <!--
+        Formulário usado para escolher qual produto será removido.
+        A lista de produtos será montada dinamicamente pelo JavaScript.
+    -->
+    <form action="">
+        <p>
+            <!--
+                Texto associado ao campo select.
+                O select funcionará como uma lista suspensa de produtos.
+            -->
+            <label for="idProduto">Produtos:</label>
+
+            <!--
+                Lista suspensa inicialmente vazia.
+                As opções serão inseridas via JavaScript,
+                a partir dos produtos retornados pela função listarProdutos().
+            -->
+            <select name="idProduto" id="idProduto">
+            </select>
+        </p>
+
+        <!--
+            Botão que executa a remoção do produto selecionado.
+            Assim como na outra página, o comportamento padrão do formulário
+            é interrompido no JavaScript.
+        -->
+        <button id="btnRemoverProduto">Remover Produto</button>
+
+        <!--
+            Script responsável por:
+            1) buscar os produtos no backend;
+            2) preencher o select com as opções;
+            3) remover o produto escolhido.
+        -->
+        <script type="module" src="removerProduto.js"></script>
+    </form>
+</body>
+
+</html>

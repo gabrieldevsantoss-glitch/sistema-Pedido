@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Produto</title>
+</head>
+
+<body>
+    <!--
+        Título principal da página.
+        Ele mostra ao usuário qual é a função desta tela.
+    -->
+    <h1>Cadastrar Produto</h1>
+
+    <!--
+        Formulário usado para coletar os dados do novo produto.
+        Neste exemplo, o envio não será feito para um servidor real.
+        Em vez disso, o JavaScript intercepta o clique no botão
+        e chama a "API" simulada do sistema.
+    -->
+    <form action="">
+        <p>
+            <!--
+                O label descreve o campo de entrada.
+                O atributo for="descricao" liga este texto ao input de id="descricao".
+            -->
+            <label for="descricao">Descrição do Produto:</label>
+
+            <!--
+                Campo onde o usuário digita o nome ou descrição do produto.
+                Exemplo: Coca-cola, Água, Suco, etc.
+            -->
+            <input type="text" name="descricao" id="descricao">
+        </p>
+
+        <p>
+            <!--
+                Rótulo do campo de preço.
+            -->
+            <label for="valor">Preço:</label>
+
+            <!--
+                Campo numérico para o valor do produto.
+                O valor digitado será lido pelo JavaScript e validado antes do cadastro.
+            -->
+            <input type="number" name="valor" id="valor">
+        </p>
+
+        <!--
+            Botão que dispara o cadastro do produto.
+            Como ele está dentro do form, o comportamento padrão seria enviar o formulário.
+            No arquivo JavaScript, usamos event.preventDefault()
+            para impedir esse envio padrão e controlar tudo via script.
+        -->
+        <button id="btnCadProduto">Cadastrar Produto</button>
+
+        <!--
+            Importa o script responsável pela lógica desta página.
+            O atributo type="module" indica que estamos trabalhando com módulos JavaScript,
+            permitindo usar import e export entre arquivos.
+        -->
+        <script type="module" src="./cadProduto.js"></script>
+    </form>
+</body>
+
+</html>
